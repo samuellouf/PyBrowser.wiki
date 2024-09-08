@@ -1,8 +1,6 @@
-
-# Arguments
 You can now launch PyBrowser with arguments.
 
-## Arguments
+# Arguments
 To launch PyBrowser with arguments, you need to use `py PyBrowser.py` or `python3 PyBrowser.py` (depending on if you're using Windows or Linux/MacOS) then add `--[your argument]=[an eventual value]`.
 
 |Argument|Description|Usage|Exemple|
